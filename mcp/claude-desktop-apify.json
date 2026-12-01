@@ -1,0 +1,16 @@
+{
+  "mcpServers": {
+    "apify-geo-and-intel": {
+      "command": "npx",
+      "args": [
+        "-y",
+        "@apify/actors-mcp-server",
+        "--actors",
+        "egg9372000/ai-seo-geo-llmstxt-auditor,egg9372000/ide-extension-marketplace-intel,egg9372000/mcp-server-registry-intel"
+      ],
+      "env": {
+        "APIFY_TOKEN": "apify_api_REPLACE_WITH_YOUR_TOKEN"
+      }
+    }
+  }
+}
