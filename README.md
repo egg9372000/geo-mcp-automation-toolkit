@@ -1,6 +1,6 @@
 # GEO & MCP Automation Toolkit
 
-Production **Generative Engine Optimization (GEO) / `llms.txt` Auditor**, **IDE Extension Marketplace Intelligence (VS Code, Open VSX, JetBrains)**, and **MCP Server Registry & npm Adoption Tracker** — built for AI SEO agencies, DevRel teams, and MCP automation engineers.
+Production **Generative Engine Optimization (GEO) / `llms.txt` Auditor**, **IDE Extension Marketplace Intelligence (VS Code, Open VSX, JetBrains)**, **MCP Server Registry Tracker**, and zero-key automation datasets — built for AI SEO agencies, DevRel teams, and MCP automation engineers.
 
 ---
 
@@ -12,7 +12,10 @@ We audited 20 leading developer & AI platforms live on **2026-12-01**. Full lead
 - **Top Scorers:** `supabase.com` (**100/100 A**), `cloudflare.com` (**98/100 A**), `bun.sh` (**97/100 A**), `apify.com` / `vercel.com` / `cursor.com` / `n8n.io` / `nextjs.org` (**96/100 A**)
 - **Notable Gaps:** `anthropic.com` (**67/100 C**), `huggingface.co` (**67/100 C**), `openai.com` (**63/100 C**) — missing root `/llms.txt`
 
-### Free Quick Check (Zero Dependencies, Node 20+)
+### Interactive Online Generator & Free CLI (Zero Dependencies, Node 20+)
+
+- **Interactive Web Hub & Generator:** [https://egg9372000.github.io/geo-mcp-automation-toolkit/](https://egg9372000.github.io/geo-mcp-automation-toolkit/)
+- **`llms.txt` Spec Index:** [https://egg9372000.github.io/geo-mcp-automation-toolkit/llms.txt](https://egg9372000.github.io/geo-mcp-automation-toolkit/llms.txt)
 
 ```bash
 node free-geo-check.mjs https://example.com
@@ -26,6 +29,7 @@ See [`free-geo-check.mjs`](./free-geo-check.mjs) for a fast single-URL check of 
 
 1. **[AI SEO / GEO & MCP Automation Kit ($19)](https://eggcellent20.gumroad.com/l/ftrhpj)** — Standalone batch GEO & `llms.txt` Auditor CLI (12 AI bots, JSON-LD, XML sitemaps, auto-generated `llms.txt` drafts, dark-mode HTML/Markdown client reports) + IDE & MCP Intel CLIs + 4 n8n workflows + MCP configs.
 2. **[n8n Zero-Key AI & Dev Intelligence Pack ($15)](https://eggcellent20.gumroad.com/l/tabczm)** — 8 import-ready n8n JSON workflows (Hacker News, GitHub Releases, arXiv papers, Official MCP Registry, npm downloads, VS Code Marketplace, `/llms.txt` monitor, Hugging Face trending models) running 100% free with zero API keys.
+3. **[SEC Form D Startup Deal-Flow Radar ($25)](https://eggcellent20.gumroad.com/l/eexatm)** — Zero-key SEC EDGAR Form D CLI + XML parser + interactive dark-mode deal dashboard (HTML/CSV/JSON) + n8n investor alert workflow.
 
 ---
 
@@ -33,9 +37,17 @@ See [`free-geo-check.mjs`](./free-geo-check.mjs) for a fast single-URL check of 
 
 Creator profile: [https://apify.com/egg9372000](https://apify.com/egg9372000)
 
-- **AI SEO / GEO & `llms.txt` Readiness Auditor** (`egg9372000/ai-seo-geo-llmstxt-auditor`)
-- **IDE Extension Marketplace Intelligence** (`egg9372000/ide-extension-marketplace-intel`)
-- **MCP Server Registry & npm Adoption Intelligence** (`egg9372000/mcp-server-registry-intel`)
+| Actor | Use Case | Apify Store |
+| --- | --- | --- |
+| **AI SEO / GEO & `llms.txt` Auditor** | Batch GEO score, 12 AI crawlers, `llms.txt` compliance | [Open](https://apify.com/egg9372000/ai-seo-geo-llmstxt-auditor) |
+| **IDE Extension Marketplace Intel** | VS Code, Open VSX & JetBrains install & rating tracking | [Open](https://apify.com/egg9372000/ide-extension-marketplace-intel) |
+| **MCP Server Registry & npm Tracker** | Official MCP Registry + live npm downloads & GitHub stats | [Open](https://apify.com/egg9372000/mcp-server-registry-intel) |
+| **SEC EDGAR Form D Startup Tracker** | Live SEC Form D fundraising rounds & XML entity intel | [Open](https://apify.com/egg9372000/sec-edgar-startup-form-d-tracker) |
+| **Apple App Store Reviews Intel** | Multi-country App Store metadata & customer reviews | [Open](https://apify.com/egg9372000/apple-app-store-reviews-intel) |
+| **ClinicalTrials.gov Pharma Pipeline** | Structured v2 clinical trial protocols, sponsors & phases | [Open](https://apify.com/egg9372000/clinicaltrials-pharma-pipeline-intel) |
+| **OpenFDA Recalls Enforcement Intel** | Drug, food & medical device recall tracking | [Open](https://apify.com/egg9372000/openfda-recalls-enforcement-intel) |
+| **Apple Podcasts Intelligence** | Top charts, search, RSS host/PR contact emails & episodes | [Open](https://apify.com/egg9372000/apple-podcasts-intelligence) |
+| **USASpending Federal Contracts Intel** | US Federal procurement contracts, grants & IDVs | [Open](https://apify.com/egg9372000/usaspending-federal-contracts-intel) |
 
 See [`mcp/claude-desktop-apify.json`](./mcp/claude-desktop-apify.json) to connect via `@apify/actors-mcp-server`.
 
