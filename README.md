@@ -48,6 +48,7 @@ Creator profile: [https://apify.com/egg9372000](https://apify.com/egg9372000)
 | **OpenFDA Recalls Enforcement Intel** | Drug, food & medical device recall tracking | [Open](https://apify.com/egg9372000/openfda-recalls-enforcement-intel) |
 | **Apple Podcasts Intelligence** | Top charts, search, RSS host/PR contact emails & episodes | [Open](https://apify.com/egg9372000/apple-podcasts-intelligence) |
 | **USASpending Federal Contracts Intel** | US Federal procurement contracts, grants & IDVs | [Open](https://apify.com/egg9372000/usaspending-federal-contracts-intel) |
+| **Greenhouse, Lever & Ashby ATS Jobs Intel** | Live tech & AI career board jobs, remote flags & salary bands | [Open](https://apify.com/egg9372000/greenhouse-lever-ashby-ats-jobs-intel) |
 
 See [`mcp/claude-desktop-apify.json`](./mcp/claude-desktop-apify.json) to connect via `@apify/actors-mcp-server`.
 
