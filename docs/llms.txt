@@ -1,0 +1,16 @@
+# GEO & MCP Automation Toolkit
+
+> Open-source AI Search Readiness (GEO) & `/llms.txt` toolkit with an interactive browser generator, 20-platform Dec 2026 benchmark dataset, zero-dependency CLI auditor, and MCP configs.
+
+This project provides practical tools to audit website AI crawler permissions (`GPTBot`, `ClaudeBot`, `PerplexityBot`), validate `/llms.txt` and `/llms-full.txt` compliance, and generate specification-compliant `llms.txt` and `robots.txt` files directly in the browser.
+
+## Interactive Tools & Docs
+
+- [AI SEO / GEO & llms.txt Readiness Hub](https://egg9372000.github.io/geo-mcp-automation-toolkit/): Browser-based interactive `/llms.txt` & `robots.txt` generator plus searchable 20-site Dec 2026 GEO benchmark leaderboard.
+- [GitHub Repository & CLI](https://github.com/egg9372000/geo-mcp-automation-toolkit): MIT-licensed source code and zero-dependency `free-geo-check.mjs` Node 20+ CLI auditor.
+- [Dec 2026 20-Platform GEO Benchmark](https://github.com/egg9372000/geo-mcp-automation-toolkit/blob/main/BENCHMARK_DEC_2026.md): Live audit data showing 70% root `/llms.txt` adoption across leading AI and developer platforms.
+
+## Optional
+
+- [Claude Desktop Apify MCP Config](https://github.com/egg9372000/geo-mcp-automation-toolkit/blob/main/mcp/claude-desktop-apify.json): Sample MCP configuration for connecting AI agents to Apify Store intelligence Actors.
+- [Dev.to Benchmark Case Study](https://dev.to/egg9372000/i-audited-20-top-ai-dev-platforms-for-llmstxt-and-ai-crawler-readiness-dec-2026-benchmark-5hf2): Technical breakdown of the Dec 2026 20-site GEO and crawler audit.
