@@ -49,6 +49,10 @@ Creator profile: [https://apify.com/egg9372000](https://apify.com/egg9372000)
 | **Apple Podcasts Intelligence** | Top charts, search, RSS host/PR contact emails & episodes | [Open](https://apify.com/egg9372000/apple-podcasts-intelligence) |
 | **USASpending Federal Contracts Intel** | US Federal procurement contracts, grants & IDVs | [Open](https://apify.com/egg9372000/usaspending-federal-contracts-intel) |
 | **Greenhouse, Lever & Ashby ATS Jobs Intel** | Live tech & AI career board jobs, remote flags & salary bands | [Open](https://apify.com/egg9372000/greenhouse-lever-ashby-ats-jobs-intel) |
+| **Remote Jobs Multi-Board Aggregator** | Deduplicated remote roles from Remotive, Himalayas, Arbeitnow & Jobicy | [Open](https://apify.com/egg9372000/remote-jobs-multi-board-aggregator) |
+| **Google News RSS Real-Time Scraper** | Real-time keyword search & country headlines via Google News RSS | [Open](https://apify.com/egg9372000/google-news-rss-realtime-scraper) |
+| **Y Combinator Companies Directory** | 6,400+ YC companies filtered by batch, hiring status & industry | [Open](https://apify.com/egg9372000/y-combinator-companies-directory-intel) |
+| **Hacker News Real-Time Intel** | Front page, Show HN, Ask HN, Who is Hiring & top comments | [Open](https://apify.com/egg9372000/hacker-news-realtime-intel) |
 
 See [`mcp/claude-desktop-apify.json`](./mcp/claude-desktop-apify.json) to connect via `@apify/actors-mcp-server`.
 
